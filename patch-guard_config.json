@@ -1,0 +1,31 @@
+{
+  "workspace_root": ".",
+  "journal_db_path": ".patch_guard_journal.db",
+  "allow_whitespace_match": true,
+  "allow_indent_shift": true,
+  "reject_ambiguous_matches": true,
+  "validate_python_ast": true,
+  "validate_json_syntax": true,
+  "preserve_line_endings": true,
+  "preserve_utf8_bom": true,
+  "allow_create_files": true,
+  "allow_delete_files": true,
+  "max_file_bytes": 2097152,
+  "max_files_per_tx": 25,
+  "max_total_patch_bytes": 8388608,
+  "max_delete_ratio": 0.85,
+  "min_lines_for_delete_ratio": 20,
+  "protected_globs": [
+    ".git",
+    ".git/**",
+    ".env",
+    ".env.*",
+    "*.pem",
+    "*.key",
+    "*.p12",
+    "id_rsa*",
+    ".patch_guard_journal.db*"
+  ],
+  "sqlite_busy_timeout_ms": 5000,
+  "fsync_writes": true
+}
